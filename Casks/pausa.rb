@@ -7,7 +7,7 @@ cask "pausa" do
   desc "20-20-20 eye breaks, artificial tears, naps, and clock tools"
   homepage "https://tools.sicena.com/pausa/"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Pausa.app"
 
