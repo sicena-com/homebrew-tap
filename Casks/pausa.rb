@@ -1,8 +1,8 @@
 cask "pausa" do
-  version "1.2.0"
-  sha256 "6a4f1d41d942988b76fae131fc925731a06a43251e510593625ac24cf5762d22"
+  version "1.2.1"
+  sha256 "9d8b449697e8ec85f519e47b8afeec783673b2e21e57a8f72b6759440ba13b82"
 
-  url "https://tools.sicena.com/pausa/downloads/Pausa-1.2.0.dmg"
+  url "https://tools.sicena.com/pausa/downloads/Pausa-1.2.1.dmg"
   name "Pausa"
   desc "20-20-20 eye breaks, artificial tears, naps, and clock tools"
   homepage "https://tools.sicena.com/pausa/"
